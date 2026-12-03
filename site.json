@@ -1,0 +1,45 @@
+{
+  "title": "The Daily Trivia Podcast",
+  "tagline": "A fresh round of trivia every weekday. Play along, keep score, and see how you stack up.",
+  "feed_url": "https://feed.podbean.com/thedailytriviapodcast/feed.xml",
+  "base_url": "",
+  "links": {
+    "listen_page": "listen/",
+    "email": "dailytriviapod@gmail.com",
+    "facebook": "",
+    "bluesky": ""
+  },
+  "platforms": [
+    {
+      "name": "Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/the-daily-trivia-podcast/id1864995500",
+      "note": "Follow the show, and leave a rating or review."
+    },
+    {
+      "name": "Spotify",
+      "url": "https://open.spotify.com/show/1H82OgTAYTrvWogi8tfrnE",
+      "note": "Follow to get every new episode."
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/channel/UCo_WU-APm-H4lbfWG9AkC3Q",
+      "note": "Listen on YouTube or YouTube Music."
+    },
+    {
+      "name": "Amazon Music",
+      "url": "https://music.amazon.com/podcasts/bce91299-3ca5-45cc-819f-49cab67b1529/the-daily-trivia-podcast",
+      "note": "Also works with Alexa."
+    },
+    {
+      "name": "Podbean",
+      "url": "https://thedailytriviapodcast.podbean.com",
+      "note": "Listen in your browser or the Podbean app."
+    },
+    {
+      "name": "Podcast Addict",
+      "url": "https://podcastaddict.com/podcast/the-daily-trivia-podcast/6763616",
+      "note": "For Android listeners."
+    }
+  ],
+  "show_rss": true
+}
