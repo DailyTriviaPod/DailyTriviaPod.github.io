@@ -233,15 +233,21 @@ def link_buttons(links, cls="links", rel=""):
         rows.append('<div class="row social">%s</div>' % "".join(social))
     return '<nav class="%s">%s</nav>' % (cls, "".join(rows)) if rows else ""
 
-def page(cfg, title, body, rel, desc, canonical="", image=""):
+def page(cfg, title, body, rel, desc, canonical="", image="", large_image="", head_extra=""):
     og = ""
     if canonical:
         og += '<link rel="canonical" href="%s">' % esc(canonical)
         og += '<meta property="og:url" content="%s">' % esc(canonical)
     if cfg.get("base_url"):
         image = cfg["base_url"].rstrip("/") + "/logo.jpg"
+    if large_image:
+        image = large_image
     if image:
         og += '<meta property="og:image" content="%s">' % esc(image)
+    if large_image:
+        og += '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+        og += '<meta name="twitter:image" content="%s">' % esc(large_image)
+    og += head_extra
     return """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -252,7 +258,7 @@ def page(cfg, title, body, rel, desc, canonical="", image=""):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="{tcard}">
 {og}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -270,7 +276,7 @@ def page(cfg, title, body, rel, desc, canonical="", image=""):
 <script src="{rel}app.js" defer></script>
 </body>
 </html>""".format(
-        title=esc(title), desc=esc(desc), og=og, body=body, rel=rel, name=esc(cfg["title"]),
+        title=esc(title), desc=esc(desc), og=og, tcard="summary_large_image" if large_image else "summary", body=body, rel=rel, name=esc(cfg["title"]),
         logo='<img src="%slogo.jpg" alt="">' % rel,
         icon='<link rel="icon" type="image/png" href="%sfavicon.png"><link rel="apple-touch-icon" href="%sapple-touch-icon.png">' % (rel, rel),
         links=link_buttons(cfg.get("links"), "links small", rel))
@@ -302,6 +308,12 @@ def split_title(t):
         a, b = t.split(" | ", 1)
         return a.strip(), b.strip()
     return t, ""
+
+def qitems_marks(e):
+    return "".join('<li data-q="%d"><span class="n"><span>%d</span></span><span class="cat">%s</span>%s'
+                   '<span class="marks"><button type="button" class="mark ok" data-v="1" aria-pressed="false" aria-label="Question %d: I got it right"></button>'
+                   '<button type="button" class="mark no" data-v="0" aria-pressed="false" aria-label="Question %d: I got it wrong"></button></span></li>'
+                   % (i, i + 1, esc(q["category"]), esc(q["question"]), i + 1, i + 1) for i, q in enumerate(e["questions"]))
 
 def qitems(e):
     return "".join('<li><span class="n"><span>%d</span></span><span class="cat">%s</span>%s</li>'
@@ -439,12 +451,30 @@ def render_episode(cfg, e, prev, nxt):
         ('<a href="../%s/">Newer →</a>' % prev["slug"]) if prev else "<span></span>")
     playalong = ""
     if qs:
-        playalong = """<section class="playalong">
+        share_url = (cfg["base_url"].rstrip("/") + "/episodes/" + e["slug"] + "/") if cfg.get("base_url") else ""
+        label = ("Episode " + e["episode"]) if e.get("episode") else nice_date(e["date"])
+        playalong = """<section class="playalong" data-show="{show}" data-label="{label}" data-url="{url}" data-cards="{cards}">
   <h2>Play along</h2>
-  <p class="hint">Today's questions. Grab a pen, jot your answers, then hit play to see how you did.</p>
-  <ol class="qlist big">{qs}</ol>
-  <div class="score"><span>Your score:</span>{btns}</div>
-</section>""".format(qs=qs, btns="".join('<button data-score="%d">%d</button>' % (i, i) for i in range(len(e["questions"]) + 1)))
+  <p class="hint">Jot your answers, hit play, then mark each one: <span class="key ok"></span> got it, <span class="key no"></span> missed it.</p>
+  <ol class="qlist big marked">{qs}</ol>
+  <div class="tally">
+    <p class="progress"><span class="left">{n}</span> to go</p>
+    <div class="result" hidden>
+      <div class="bigscore"><span class="got">0</span><span class="of">/{n}</span></div>
+      <p class="verdict"></p>
+      <div class="sharebar">
+        <button type="button" class="sh primary" data-act="copy">Copy my score</button>
+        <button type="button" class="sh" data-act="native" hidden>Share…</button>
+        <button type="button" class="sh" data-act="facebook">Facebook</button>
+        <button type="button" class="sh" data-act="bluesky">Bluesky</button>
+        <button type="button" class="sh" data-act="x">X</button>
+        <button type="button" class="sh" data-act="threads">Threads</button>
+      </div>
+      <p class="sharenote" hidden></p>
+      <button type="button" class="reset">Start over</button>
+    </div>
+  </div>
+</section>""".format(qs=qitems_marks(e), n=len(e["questions"]), show=esc(cfg["title"]), label=esc(label), url=esc(share_url), cards="1" if len(e["questions"]) == CARD_TOTAL else "")
     body = """<main class="wrap ep">
   <a class="back" href="../">← All episodes</a>
   <div class="eyebrow">{meta}</div>
@@ -459,6 +489,28 @@ def render_episode(cfg, e, prev, nxt):
     desc = "Play along: " + "; ".join(q["question"] for q in e["questions"][:3]) if e["questions"] else cfg["tagline"]
     canon = (cfg["base_url"].rstrip("/") + "/episodes/" + e["slug"] + "/") if cfg.get("base_url") else ""
     return page(cfg, e["title"] + " — " + cfg["title"], body, "../../", desc, canon, e.get("image") or cfg.get("_image"))
+
+CARD_TOTAL = 6   # static/score/0.png ... 6.png are made for 6-question episodes
+
+def render_score_page(cfg, e, k):
+    """Tiny page that exists so a shared link previews as 'I got k/6' with the
+    matching logo card; people who click it go straight to the episode."""
+    n = len(e["questions"])
+    base = cfg.get("base_url", "").rstrip("/")
+    ep_url = (base + "/episodes/" + e["slug"] + "/") if base else "../../"
+    label = ("Episode " + e["episode"]) if e.get("episode") else nice_date(e["date"])
+    title = "I got %d/%d on %s" % (k, n, cfg["title"])
+    desc = "%s: %s — play along and see if you can beat it." % (label, split_title(e["title"])[0].rstrip("."))
+    body = """<main class="wrap ep" style="text-align:center;padding:60px 20px">
+  <h1 class="eptitle">{k}/{n}</h1>
+  <p class="tag" style="margin:10px auto 24px">Think you can beat it?</p>
+  <a class="cta" href="../../">Play {label} →</a>
+</main>
+<script>location.replace("../../");</script>""".format(k=k, n=n, label=esc(label))
+    canon = (ep_url + "score/%d/" % k) if base else ""
+    img = (base + "/score/%d.png" % k) if base else ""
+    return page(cfg, title, body, "../../../../", desc, canon, "", img,
+                '<meta name="robots" content="noindex">')
 
 def write(path, s):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -495,6 +547,9 @@ def main():
         prev = eps[i - 1] if i > 0 else None
         nxt = eps[i + 1] if i + 1 < len(eps) else None
         write(os.path.join(OUT, "episodes", e["slug"], "index.html"), render_episode(cfg, e, prev, nxt))
+        if len(e["questions"]) == CARD_TOTAL:
+            for k in range(CARD_TOTAL + 1):
+                write(os.path.join(OUT, "episodes", e["slug"], "score", str(k), "index.html"), render_score_page(cfg, e, k))
     write(os.path.join(OUT, "404.html"), page(cfg, "Not found", '<main class="wrap"><p class="empty">That page isn\'t here. <a href="/">See every episode</a>.</p></main>', "/", cfg["tagline"]))
     if cfg.get("base_url"):
         b = cfg["base_url"].rstrip("/")

@@ -166,3 +166,33 @@ a.ccard:hover{border-color:var(--accent);transform:translateY(-2px)}
 .feedurl{display:block;margin:12px 0 14px;padding:10px 12px;background:#000;border:1px solid var(--line);border-radius:10px;color:#ddd;font-size:13px;overflow-wrap:anywhere}
 .contact h1 em, .pagetitle em{font-style:normal;color:var(--accent)}
 @media (max-width:700px){.cgrid.two{grid-template-columns:1fr}}
+
+/* Play along: right/wrong marks + tally + share */
+.qlist.marked li{padding-right:104px;min-height:44px}
+.marks{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;gap:8px}
+.mark,.key{width:40px;height:40px;border-radius:10px;border:2px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;position:relative;padding:0;transition:background .12s,border-color .12s}
+.key{display:inline-block;width:20px;height:20px;border-radius:6px;vertical-align:-4px;cursor:default;margin:0 2px}
+.mark::after,.key::after{position:absolute;inset:0;display:grid;place-items:center;font:700 20px/1 Inter,system-ui,sans-serif;color:rgba(255,255,255,.35)}
+.key::after{font-size:12px}
+.mark.ok::after,.key.ok::after{content:"\2713"}
+.mark.no::after,.key.no::after{content:"\2715"}
+.mark.ok:hover{border-color:#2ecc71}.mark.no:hover{border-color:var(--accent)}
+.mark.ok.on,.key.ok{background:#1fa95a;border-color:#1fa95a}
+.mark.no.on,.key.no{background:var(--accent);border-color:var(--accent)}
+.mark.on::after,.key::after{color:#fff}
+.qlist.marked li.right .n{background:#1fa95a}
+.qlist.marked li.wrong{opacity:.75}
+.tally{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12)}
+.progress{margin:0;color:var(--ink2);font-weight:600}
+.result{text-align:center}
+.bigscore{font:400 88px/1 "Bebas Neue",Impact,sans-serif;letter-spacing:.02em}
+.bigscore .got{color:var(--accent-hi)}
+.bigscore .of{color:#fff}
+.verdict{margin:6px 0 16px;font-size:18px;font-weight:600}
+.sharebar{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.sh{padding:11px 18px;border-radius:99px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
+.sh:hover{border-color:var(--accent)}
+.sh.primary{background:var(--accent);border-color:var(--accent)}
+.sharenote{color:var(--ink2);font-size:14px;margin:12px 0 0}
+.reset{margin-top:14px;background:none;border:0;color:var(--ink2);text-decoration:underline;font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
+@media (max-width:560px){.qlist.marked li{padding-right:92px}.mark{width:36px;height:36px}.bigscore{font-size:72px}}
