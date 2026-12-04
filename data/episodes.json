@@ -2,6 +2,50 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/df4a00c0-0ac5-3ba0-8c6f-d59570ff3956",
+   "title": "Saints, Dinosaurs, Hip-Hop, Bones | General Knowledge Quiz for December 4",
+   "date": "2026-12-04",
+   "audio": "https://mcdn.podbean.com/mf/web/riar5692fzp8b5mj/2026_12_04.mp3",
+   "duration": "484",
+   "link": "https://thedailytriviapodcast.podbean.com/e/saints-dinosaurs-hip-hop-bones-general-knowledge-quiz-for-december-4/",
+   "image": "",
+   "notes": "<p>Please let my medical pronunciations be correct on this one 😳</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Saints: Carlo Acutis is the first saint to be a member of what demographic group?<br>\n2. Dinosaurs: The largest dinosaur to have existed is named partially after which South American nation where its fossils were discovered?<br>\n3. Hip-Hop: Who is the only hip hop group to record with both Tupac and Biggie?<br>\n4. Bones: The Gladiolus is the longest bone in what part of your skeleton?<br>\n5. Scientific Laws: The law that states: “The pressure of a gas is inversely proportional to its volume at a constant temperature.“ is named after what scientist?<br>\n6. American Geography: What is the largest city in the contiguous US by total amount of land and water area?</p>",
+   "questions": [
+    {
+     "category": "Saints",
+     "question": "Carlo Acutis is the first saint to be a member of what demographic group?"
+    },
+    {
+     "category": "Dinosaurs",
+     "question": "The largest dinosaur to have existed is named partially after which South American nation where its fossils were discovered?"
+    },
+    {
+     "category": "Hip-Hop",
+     "question": "Who is the only hip hop group to record with both Tupac and Biggie?"
+    },
+    {
+     "category": "Bones",
+     "question": "The Gladiolus is the longest bone in what part of your skeleton?"
+    },
+    {
+     "category": "Scientific Laws",
+     "question": "The law that states: “The pressure of a gas is inversely proportional to its volume at a constant temperature.“ is named after what scientist?"
+    },
+    {
+     "category": "American Geography",
+     "question": "What is the largest city in the contiguous US by total amount of land and water area?"
+    }
+   ],
+   "categories": [
+    "Saints",
+    "Dinosaurs",
+    "Hip-Hop",
+    "Bones"
+   ],
+   "episode": "243",
+   "slug": "2026-12-04-saints-dinosaurs-hip-hop-bones"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/a2ddc7be-de9d-3d17-a2f9-93b420cd4ac3",
    "title": "Generals, Borders, Currencies, and More! | General Knowledge Quiz for December 3",
    "date": "2026-12-03",
