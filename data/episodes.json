@@ -2,6 +2,49 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/6231c60f-addb-3ddb-ac4d-488e78c896bd",
+   "title": "Medical Firsts, Stand-up, Breakfast, and More! | General Knowledge Quiz for December 7",
+   "date": "2026-12-07",
+   "audio": "https://mcdn.podbean.com/mf/web/djyssf8xeyyuy7aa/2026_12_07.mp3",
+   "duration": "561",
+   "link": "https://thedailytriviapodcast.podbean.com/e/medical-firsts-stand-up-breakfast-and-more-general-knowledge-quiz-for-december-7/",
+   "image": "",
+   "notes": "<p>Wanted something to get the Ron Swanson's of the world excited.</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Medical Firsts: In 1846, dentist William Morton and surgeon John Collins Warren gave the first public demonstration of what medical breakthrough that made surgery far more comfortable?<br>\n2. Stand-up: Which comedian famous for his \"Seven Dirty Words\" routine, became the first host of Saturday Night Live in 1975?<br>\n3. Architecture in the Olympics: Architecture was an event in the Olympics and was last held in 1948 in what host city that wouldn't host the Olympics again until 2012?<br>\n4. Breakfast Foods: What food company makes Grape-Nuts? A food that is neither grapes nor nuts.<br>\n5. Diseases in History: In 2014, what disease was literally found in Maryland? Previously, it had only been able to be located in Atlanta a town near Novosibirsk.<br>\n6. The Space Race: What dog was the first living organism to orbit the earth aboard Sputnik 2 in 1957?</p>",
+   "questions": [
+    {
+     "category": "Medical Firsts",
+     "question": "In 1846, dentist William Morton and surgeon John Collins Warren gave the first public demonstration of what medical breakthrough that made surgery far more comfortable?"
+    },
+    {
+     "category": "Stand-up",
+     "question": "Which comedian famous for his \"Seven Dirty Words\" routine, became the first host of Saturday Night Live in 1975?"
+    },
+    {
+     "category": "Architecture in the Olympics",
+     "question": "Architecture was an event in the Olympics and was last held in 1948 in what host city that wouldn't host the Olympics again until 2012?"
+    },
+    {
+     "category": "Breakfast Foods",
+     "question": "What food company makes Grape-Nuts? A food that is neither grapes nor nuts."
+    },
+    {
+     "category": "Diseases in History",
+     "question": "In 2014, what disease was literally found in Maryland? Previously, it had only been able to be located in Atlanta a town near Novosibirsk."
+    },
+    {
+     "category": "The Space Race",
+     "question": "What dog was the first living organism to orbit the earth aboard Sputnik 2 in 1957?"
+    }
+   ],
+   "categories": [
+    "Medical Firsts",
+    "Stand-up",
+    "Breakfast"
+   ],
+   "episode": "244",
+   "slug": "2026-12-07-medical-firsts-stand-up-breakfast"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/df4a00c0-0ac5-3ba0-8c6f-d59570ff3956",
    "title": "Saints, Dinosaurs, Hip-Hop, Bones | General Knowledge Quiz for December 4",
    "date": "2026-12-04",
