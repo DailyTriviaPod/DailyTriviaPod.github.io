@@ -2,6 +2,49 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/056a454b-3b1b-35e4-8bf2-a2b3784385dd",
+   "title": "Knights, Mars, Famous Pets, and MORE! | General Knowledge Quiz for December 8",
+   "date": "2026-12-08",
+   "audio": "https://mcdn.podbean.com/mf/web/ykgs8eubadgqyf4t/2026_12_08.mp3",
+   "duration": "471",
+   "link": "https://thedailytriviapodcast.podbean.com/e/knights-mars-famous-pets-and-more-general-knowledge-quiz-for-december-8/",
+   "image": "",
+   "notes": "<p>Rock on Penguins!</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Knights: In June of 2026, what actor notable for roles in Luther and The Office was knighted by King Charles III?<br>\n2. Endangered Species: The Endangered Species Act of 1973, designed to protect threatened and endangered plants and animals, was signed into law by what President?<br>\n3. Mars: Mars has a thin atmosphere with 95% of it being made of what gas?<br>\n4. Famous Pets: Olivia Benson and Meredith Grey are lead female characters from Law and Order SVU and Grey's Anatomy, respectively. They also happen to be the namesake of two cats owned by what pop star?<br>\n5. The Internet: CAPTCHA, is that annoying checkbox we all have to deal with on the internet. It's actually an acronym that contains a test named after what pioneering computer scientist?<br>\n6. Pop Stars: Which artist currently holds the record for most number one hits on the billboard hot 100 charts?</p>",
+   "questions": [
+    {
+     "category": "Knights",
+     "question": "In June of 2026, what actor notable for roles in Luther and The Office was knighted by King Charles III?"
+    },
+    {
+     "category": "Endangered Species",
+     "question": "The Endangered Species Act of 1973, designed to protect threatened and endangered plants and animals, was signed into law by what President?"
+    },
+    {
+     "category": "Mars",
+     "question": "Mars has a thin atmosphere with 95% of it being made of what gas?"
+    },
+    {
+     "category": "Famous Pets",
+     "question": "Olivia Benson and Meredith Grey are lead female characters from Law and Order SVU and Grey's Anatomy, respectively. They also happen to be the namesake of two cats owned by what pop star?"
+    },
+    {
+     "category": "The Internet",
+     "question": "CAPTCHA, is that annoying checkbox we all have to deal with on the internet. It's actually an acronym that contains a test named after what pioneering computer scientist?"
+    },
+    {
+     "category": "Pop Stars",
+     "question": "Which artist currently holds the record for most number one hits on the billboard hot 100 charts?"
+    }
+   ],
+   "categories": [
+    "Knights",
+    "Mars",
+    "Famous Pets"
+   ],
+   "episode": "245",
+   "slug": "2026-12-08-knights-mars-famous-pets-and"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/6231c60f-addb-3ddb-ac4d-488e78c896bd",
    "title": "Medical Firsts, Stand-up, Breakfast, and More! | General Knowledge Quiz for December 7",
    "date": "2026-12-07",
