@@ -2,6 +2,49 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/2f855e1b-bdef-34b6-b92f-bd140f3331d6",
+   "title": "Genetics, Bridges, The Milky Way, and MORE! | General Knowledge Quiz for December 9",
+   "date": "2026-12-09",
+   "audio": "https://mcdn.podbean.com/mf/web/j3583ihnqkjhtaxa/2026_12_09.mp3",
+   "duration": "466",
+   "link": "https://thedailytriviapodcast.podbean.com/e/genetics-bridges-the-milky-way-and-more-general-knowledge-quiz-for-december-9/",
+   "image": "",
+   "notes": "<p>New website everyone!</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nPlay along here: www.dailytriviapod.com<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Viral Moments: What artist performed the first all Spanish halftime show at the Superbowl in 2026?<br>\n2. Genetics: Meiosis is a cell division process that splits the amount of chromosomes creating what type of cells?<br>\n3. Bridges: With more than 200, which commonwealth in the U.S. has the most covered bridges?<br>\n4. The Milky Way: The Black Hole at the center of the Milky Way galaxy is named after what zodiac sign?<br>\n5. Opera Houses: Which opera house, with about 3,800 seats and standing room for nearly 200 more, is the world's largest by capacity?<br>\n6. Childrens stories: In the book and film of Matilda, who was the headmistress of the Crunchem Hall Primary School?</p>",
+   "questions": [
+    {
+     "category": "Viral Moments",
+     "question": "What artist performed the first all Spanish halftime show at the Superbowl in 2026?"
+    },
+    {
+     "category": "Genetics",
+     "question": "Meiosis is a cell division process that splits the amount of chromosomes creating what type of cells?"
+    },
+    {
+     "category": "Bridges",
+     "question": "With more than 200, which commonwealth in the U.S. has the most covered bridges?"
+    },
+    {
+     "category": "The Milky Way",
+     "question": "The Black Hole at the center of the Milky Way galaxy is named after what zodiac sign?"
+    },
+    {
+     "category": "Opera Houses",
+     "question": "Which opera house, with about 3,800 seats and standing room for nearly 200 more, is the world's largest by capacity?"
+    },
+    {
+     "category": "Childrens stories",
+     "question": "In the book and film of Matilda, who was the headmistress of the Crunchem Hall Primary School?"
+    }
+   ],
+   "categories": [
+    "Genetics",
+    "Bridges",
+    "The Milky Way"
+   ],
+   "episode": "246",
+   "slug": "2026-12-09-genetics-bridges-the-milky-way"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/056a454b-3b1b-35e4-8bf2-a2b3784385dd",
    "title": "Knights, Mars, Famous Pets, and MORE! | General Knowledge Quiz for December 8",
    "date": "2026-12-08",
