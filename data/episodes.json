@@ -2,6 +2,41 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/51dd58ec-cca3-3a99-b253-613738df977f",
+   "title": "Legendary Creatures, Water Polo, Mountain Ranges, and MORE! | General Knowledge Quiz for December 14",
+   "date": "2026-12-14",
+   "audio": "https://mcdn.podbean.com/mf/web/fgt4bymg4vavbg5h/2026_12_14.mp3",
+   "duration": "527",
+   "link": "https://thedailytriviapodcast.podbean.com/e/legendary-creatures-water-polo-mountain-ranges-and-more-general-knowledge-quiz-for-december-14/",
+   "image": "",
+   "notes": "<p>New Housekeeping updates! It's what you all come here for....</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nWebsite: <a href=\"https://dailytriviapod.com/\" target=\"_blank\" rel=\"noopener\">DailyTriviaPod.com</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Legendary Creatures: In Greek mythology, Chiron was half man and half horse, aka what kind of creature?<br>\n2. Water Polo: In Water polo, how many points are scored on each goal?<br>\n3. Diving: What French ocean explorer co-invented the Aqua-Lung, the first widely successful scuba system, in 1943?<br>\n4. Mountain Ranges: Stretching across Tunisia, Algeria, and <br>\nMorocco, what mountain range shares its name with a Greek Titan?<br>\n5. The Tudors: A godson of Elizabeth I, Sir John Harington is widely credited with being the inventor of what device?<br>\n6. Jane Austen: Norland Park is the home that is one of the settings in which one of Jane Austen's novels?</p>",
+   "questions": [
+    {
+     "category": "Legendary Creatures",
+     "question": "In Greek mythology, Chiron was half man and half horse, aka what kind of creature?"
+    },
+    {
+     "category": "Water Polo",
+     "question": "In Water polo, how many points are scored on each goal?"
+    },
+    {
+     "category": "Diving",
+     "question": "What French ocean explorer co-invented the Aqua-Lung, the first widely successful scuba system, in 1943?"
+    },
+    {
+     "category": "Mountain Ranges",
+     "question": "Stretching across Tunisia, Algeria, and"
+    }
+   ],
+   "categories": [
+    "Legendary Creatures",
+    "Water Polo",
+    "Mountain Ranges"
+   ],
+   "episode": "249",
+   "slug": "2026-12-14-legendary-creatures-water-polo-mountain"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/e231964e-e105-3c63-a449-b12a2dd50129",
    "title": "Horror Films, Vaccines, TV Theme Songs, Ancient China | General Knowledge Quiz for December 11",
    "date": "2026-12-11",
