@@ -2,6 +2,49 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/748a0f50-c1dc-33ed-bdce-307b7458f662",
+   "title": "Special HOLIDAY Ep: Music, Movies, and History! | General Knowledge Quiz for December 23",
+   "date": "2026-12-23",
+   "audio": "https://mcdn.podbean.com/mf/web/887sekju243j22ny/2026_12_23.mp3",
+   "duration": "502",
+   "link": "https://thedailytriviapodcast.podbean.com/e/special-holiday-ep-music-movies-and-history-general-knowledge-quiz-for-december-23/",
+   "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog21565980/Logo_V15_Holidayb2s6g.jpg",
+   "notes": "<p>Happy Holidays! First themed episode of the pod!</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nWebsite: <a href=\"https://dailytriviapod.com/\" target=\"_blank\" rel=\"noopener\">DailyTriviaPod.com</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. The Soviet Union: What politician resigned as President on December 25th, 1991, leading to the dissolution of the Soviet Union?<br>\n2. Miracle on 34th Street: In Miracle on 34th Street (1947), what government agency leads the judge to rule that Kris Kringle is the one and only Santa Claus?<br>\n3. Space Telescopes: What object was launched into space on December 25th, 2021, improving on the images captured by the Hubble telescope?<br>\n4. Best-Selling Singles: What Christmas song is the best-selling single of all time?<br>\n5. Eid al-Fitr: The Islamic holiday breaking the fast at the end of Ramadan is known as what?<br>\n6. Christmas Lyrics: In The Christmas Song, what age is given as the upper limit for how old somebody can be wished a Merry Christmas?</p>",
+   "questions": [
+    {
+     "category": "The Soviet Union",
+     "question": "What politician resigned as President on December 25th, 1991, leading to the dissolution of the Soviet Union?"
+    },
+    {
+     "category": "Miracle on 34th Street",
+     "question": "In Miracle on 34th Street (1947), what government agency leads the judge to rule that Kris Kringle is the one and only Santa Claus?"
+    },
+    {
+     "category": "Space Telescopes",
+     "question": "What object was launched into space on December 25th, 2021, improving on the images captured by the Hubble telescope?"
+    },
+    {
+     "category": "Best-Selling Singles",
+     "question": "What Christmas song is the best-selling single of all time?"
+    },
+    {
+     "category": "Eid al-Fitr",
+     "question": "The Islamic holiday breaking the fast at the end of Ramadan is known as what?"
+    },
+    {
+     "category": "Christmas Lyrics",
+     "question": "In The Christmas Song, what age is given as the upper limit for how old somebody can be wished a Merry Christmas?"
+    }
+   ],
+   "categories": [
+    "Special HOLIDAY Ep: Music",
+    "Movies",
+    "History!"
+   ],
+   "episode": "256",
+   "slug": "2026-12-23-special-holiday-ep-music-movies"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/38b8adfb-7038-34dd-bf18-a5f03bf40db9",
    "title": "Decathlons, Mardi Gras, Crime Dramas, Hawks | General Knowledge Quiz for December 22",
    "date": "2026-12-22",
