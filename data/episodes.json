@@ -2,6 +2,49 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/3c8bade3-efe2-3d11-bcc1-857c05dbf1ac",
+   "title": "HOLIDAY EPISODE! Festivus, Die Hard, Kwanzaa, and More! | Holiday Knowledge Quiz for December 24",
+   "date": "2026-12-24",
+   "audio": "https://mcdn.podbean.com/mf/web/kmrcmqqat7k5gshw/2026_12_24.mp3",
+   "duration": "439",
+   "link": "https://thedailytriviapodcast.podbean.com/e/holiday-episode-festivus-die-hard-kwanzaa-and-more-holiday-knowledge-quiz-for-december-24/",
+   "image": "",
+   "notes": "<p>I GOT A LOT OF PROBLEMS WITH YOU PEOPLE!</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nWebsite: <a href=\"https://dailytriviapod.com/\" target=\"_blank\" rel=\"noopener\">DailyTriviaPod.com</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Festivus: Which of these is NOT a tradition at an orthodox Festivus celebration: raising an aluminum pole, ordering take-out, or the Airing of Grievances?<br>\n2. Die Hard: In Die Hard, and yes, it totally is a Christmas movie, what is the first name of John McClane's wife?<br>\n3. Kwanzaa: The holiday of Kwanzaa was started in 1966 in which city?<br>\n4. Holiday Music: The essential holiday playlist on Apple Music starts with the 1957 version of Jingle Bell Rock. Who is the artist that performs that song?<br>\n5. Home Alone: In Home Alone, Kate McCallister hitches a ride with Gus Polinski for the last leg of her journey back to Chicago. Which city did they depart from?<br>\n6. Hanukkah Songs: Light One Candle is a Hanukkah song released by what musical act in 1986?</p>",
+   "questions": [
+    {
+     "category": "Festivus",
+     "question": "Which of these is NOT a tradition at an orthodox Festivus celebration: raising an aluminum pole, ordering take-out, or the Airing of Grievances?"
+    },
+    {
+     "category": "Die Hard",
+     "question": "In Die Hard, and yes, it totally is a Christmas movie, what is the first name of John McClane's wife?"
+    },
+    {
+     "category": "Kwanzaa",
+     "question": "The holiday of Kwanzaa was started in 1966 in which city?"
+    },
+    {
+     "category": "Holiday Music",
+     "question": "The essential holiday playlist on Apple Music starts with the 1957 version of Jingle Bell Rock. Who is the artist that performs that song?"
+    },
+    {
+     "category": "Home Alone",
+     "question": "In Home Alone, Kate McCallister hitches a ride with Gus Polinski for the last leg of her journey back to Chicago. Which city did they depart from?"
+    },
+    {
+     "category": "Hanukkah Songs",
+     "question": "Light One Candle is a Hanukkah song released by what musical act in 1986?"
+    }
+   ],
+   "categories": [
+    "HOLIDAY EPISODE! Festivus",
+    "Die Hard",
+    "Kwanzaa"
+   ],
+   "episode": "257",
+   "slug": "2026-12-24-holiday-episode-festivus-die-hard"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/748a0f50-c1dc-33ed-bdce-307b7458f662",
    "title": "Special HOLIDAY Ep: Music, Movies, and History! | General Knowledge Quiz for December 23",
    "date": "2026-12-23",
