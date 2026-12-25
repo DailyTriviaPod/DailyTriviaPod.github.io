@@ -2,6 +2,50 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/1ab81aec-c459-3580-a45b-d64bebdf107c",
+   "title": "HOLIDAY EPISODE! Music, Movies, Athletes, and Space! | General Knowledge quiz for XMAS!",
+   "date": "2026-12-25",
+   "audio": "https://mcdn.podbean.com/mf/web/zay82u9ez6un4ky7/2026_12_25.mp3",
+   "duration": "487",
+   "link": "https://thedailytriviapodcast.podbean.com/e/holiday-episode-music-movies-athletes-and-space-general-knowledge-quiz-for-xmas/",
+   "image": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog21565980/Logo_V15_Holiday8vvz7.jpg",
+   "notes": "<p>Merry Christmas Everyone!</p>\n<p>🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nWebsite: <a href=\"https://dailytriviapod.com/\" target=\"_blank\" rel=\"noopener\">DailyTriviaPod.com</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!<br>\n<br>\nQUESTIONS:<br>\n<br>\n1. Christmas Songs: In 1947, Gene Autry penned what classic Christmas tune after riding in a holiday parade?<br>\n2. Baseball Legends: What baseball player who became known as \"The Man of Steal\" was born on December 25th, 1958?<br>\n3. Hanukkah: The candle that lights all the other candles during Hanukkah is known as what?<br>\n4. It's a Wonderful Life: In It's a Wonderful Life, Uncle Billy loses a sum of money that could land George in jail for financial crimes. How much money was it?<br>\n5. Soul Music: What American singer and entertainer died on December 25th, 2006, at the age of 73?<br>\n6. The British Monarchy: What item, crucial to coronations in the British monarchy, was stolen on December 25th, 1950, and recovered about 4 months later in Scotland?</p>",
+   "questions": [
+    {
+     "category": "Christmas Songs",
+     "question": "In 1947, Gene Autry penned what classic Christmas tune after riding in a holiday parade?"
+    },
+    {
+     "category": "Baseball Legends",
+     "question": "What baseball player who became known as \"The Man of Steal\" was born on December 25th, 1958?"
+    },
+    {
+     "category": "Hanukkah",
+     "question": "The candle that lights all the other candles during Hanukkah is known as what?"
+    },
+    {
+     "category": "It's a Wonderful Life",
+     "question": "In It's a Wonderful Life, Uncle Billy loses a sum of money that could land George in jail for financial crimes. How much money was it?"
+    },
+    {
+     "category": "Soul Music",
+     "question": "What American singer and entertainer died on December 25th, 2006, at the age of 73?"
+    },
+    {
+     "category": "The British Monarchy",
+     "question": "What item, crucial to coronations in the British monarchy, was stolen on December 25th, 1950, and recovered about 4 months later in Scotland?"
+    }
+   ],
+   "categories": [
+    "HOLIDAY EPISODE! Music",
+    "Movies",
+    "Athletes",
+    "Space!"
+   ],
+   "episode": "258",
+   "slug": "2026-12-25-holiday-episode-music-movies-athletes"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/3c8bade3-efe2-3d11-bcc1-857c05dbf1ac",
    "title": "HOLIDAY EPISODE! Festivus, Die Hard, Kwanzaa, and More! | Holiday Knowledge Quiz for December 24",
    "date": "2026-12-24",
