@@ -2,6 +2,50 @@
  "image": "https://pbcdn1.podbean.com/imglogo/image-logo/21565980/Logo_V1689854.jpg",
  "episodes": [
   {
+   "guid": "thedailytriviapodcast.podbean.com/b3d53381-1f3f-3da7-9a09-e56b3c769b51",
+   "title": "The Mafia, Samples, Mark Twain, Meteor Showers | General Knowledge Quiz for January 1",
+   "date": "2027-01-01",
+   "audio": "https://mcdn.podbean.com/mf/web/4r75ez772yqqmmah/2027_01_01.mp3",
+   "duration": "515",
+   "link": "https://thedailytriviapodcast.podbean.com/e/the-mafia-samples-mark-twain-meteor-showers-general-knowledge-quiz-for-january-1/",
+   "image": "",
+   "notes": "<p>Happy 2027!<br>\n<br>\n🎧 If you've been enjoying The Daily Trivia Podcast, I'd love your support! Follow on social media for updates, new episodes, or to get in touch:<br>\n<br>\nFacebook: <a href=\"https://www.facebook.com/profile.php?id=61588444247527\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nBlue Sky: <a href=\"https://bsky.app/profile/dailytriviapod.bsky.social\" target=\"_blank\" rel=\"noopener\">FOLLOW HERE!</a><br>\nWebsite: <a href=\"https://dailytriviapod.com/\" target=\"_blank\" rel=\"noopener\">DailyTriviaPod.com</a><br>\n<br>\nPlease subscribe and if you want to get in touch, you can send an email to <a href=\"mailto:dailytriviapod@gmail.com\" target=\"_blank\" rel=\"noopener\">dailytriviapod@gmail.com</a><br>\n<br>\nThanks and I look forward to bringing you fun trivia every day!</p>\n<p>🙌 Question 2 was sent in by Clayton. Thanks for the great question! Check out 100 Top Tens at <a href=\"https://www.100toptens.com/\" target=\"_blank\" rel=\"noopener\">www.100toptens.com</a></p>\n<p><br>\nQUESTIONS:<br>\n<br>\n1. The Mafia: Lucky Luciano was a crime boss who founded what organization to settle disputes among other crime families?<br>\n2. Samples: The Sugarhill Gang’s “Rapper’s Delight” borrows its famous bass line from what Chic song? (sent in by Clayton)<br>\n3. Mark Twain: Mark Twain was the pen name of Samuel Clemens. Mark Twain is a measurement of water depth equating to how many feet deep?<br>\n4. Meteor Showers: What meteor shower that occurs in mid August is caused by debris from a comet?<br>\n5. Westerns: Richard Boone played Paladin in a Western TV Series known by what 4 word title, that accurately describes the main character's assets and what he's willing to do?<br>\n6. Aviation: The Lockheed C-130 military transport plane is better known by the name of which hero of Greek and Roman mythology?</p>",
+   "questions": [
+    {
+     "category": "The Mafia",
+     "question": "Lucky Luciano was a crime boss who founded what organization to settle disputes among other crime families?"
+    },
+    {
+     "category": "Samples",
+     "question": "The Sugarhill Gang’s “Rapper’s Delight” borrows its famous bass line from what Chic song? (sent in by Clayton)"
+    },
+    {
+     "category": "Mark Twain",
+     "question": "Mark Twain was the pen name of Samuel Clemens. Mark Twain is a measurement of water depth equating to how many feet deep?"
+    },
+    {
+     "category": "Meteor Showers",
+     "question": "What meteor shower that occurs in mid August is caused by debris from a comet?"
+    },
+    {
+     "category": "Westerns",
+     "question": "Richard Boone played Paladin in a Western TV Series known by what 4 word title, that accurately describes the main character's assets and what he's willing to do?"
+    },
+    {
+     "category": "Aviation",
+     "question": "The Lockheed C-130 military transport plane is better known by the name of which hero of Greek and Roman mythology?"
+    }
+   ],
+   "categories": [
+    "The Mafia",
+    "Samples",
+    "Mark Twain",
+    "Meteor Showers"
+   ],
+   "episode": "263",
+   "slug": "2027-01-01-the-mafia-samples-mark-twain"
+  },
+  {
    "guid": "thedailytriviapodcast.podbean.com/cc619661-4bc6-3d96-9d99-83043e791a58",
    "title": "HAPPY NYE! The Berlin Wall, Lightning, Alexander the Great, Mercury | General Knowledge Quiz for December 31",
    "date": "2026-12-31",
